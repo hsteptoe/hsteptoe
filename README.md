@@ -5,8 +5,9 @@
     Senior Scientist in International Applied Science working at
     <a href="https://www.metoffice.gov.uk/">Met Office</a>, UK (he/him).
   <br>
-    Using data science to understand the impacts of weather and climate change around the world.
-  </b>
+    <i>Using data science to understand the impacts of weather and climate change around the world.</i>
+  </b><br>
+  Contributing Author and Chapter Scientist for IPCC AR7 WGI.
   <br><br>
   Hamish does data science with 👇
   <br><br>
